@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Quote Generator",
+    "slug": "quote-generator-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#667eea"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
